@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Areas | Muhammad Habib Qureshi</title>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Animation Libraries -->
+    <!-- Animation Libraries Removed -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#D4AF37', /* Golden */
+                            dark: '#B5952F',
+                            light: '#3D3210',
+                            lighter: '#1F1908',
+                        },
+                        secondary: {
+                            DEFAULT: '#0b0d12', /* Darker Header/Footer */
+                            light: '#1c2230',
+                        },
+                        text: {
+                            dark: '#f0f0f0',
+                            gray: '#a0aec0',
+                            light: '#718096',
+                        },
+                        bg: {
+                            main: '#13161F',
+                            light: '#161a25',
+                            section: '#0f1219',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px rgba(0, 0, 0, 0.5)',
+                        'gleam': '0 0 15px rgba(212, 175, 55, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            --primary: #D4AF37;
+        }
+
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Glassmorphism Refinements */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(212, 175, 55, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+
+        /* Gradient Background for Sections */
+        .bg-mesh {
+            background-color: #13161F;
+            background-image:
+                radial-gradient(at 0% 0%, rgba(212, 175, 55, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(30, 58, 138, 0.05) 0px, transparent 50%);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-text-dark bg-bg-main antialiased overflow-x-hidden leading-relaxed">
+    <!-- Custom Cursor Removed -->
+
+    <!-- Navbar -->
+    <header class="bg-bg-main sticky top-0 z-50 shadow-md transition-all duration-300 py-4" id="navbar">
+        <div class="container mx-auto px-5 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2.5 text-xl font-bold text-gray-100">
+                <i class="fas fa-scale-balanced text-primary text-2xl"></i>
+                <span class="font-serif hidden sm:inline">MH Qureshi law Firm</span>
+                <span class="font-serif sm:hidden">MHQLF</span>
+            </a>
+            <!-- Desktop Nav -->
+            <nav class="hidden md:block" id="navMenu">
+                <ul class="flex gap-8">
+                    <li><a href="about.html"
+                            class="text-gray-200 font-medium hover:text-primary relative group transition-colors">About<span
+                                class="absolute bottom-[-5px] left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+                    </li>
+                    <li><a href="practice-areas.html"
+                            class="text-primary font-medium hover:text-primary relative group transition-colors">Practice
+                            Areas<span
+                                class="absolute bottom-[-5px] left-0 w-full h-0.5 bg-primary transition-all duration-300"></span></a>
+                    </li>
+                    <li><a href="highlights.html"
+                            class="text-gray-200 font-medium hover:text-primary relative group transition-colors">Highlights<span
+                                class="absolute bottom-[-5px] left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+                    </li>
+                    <li><a href="news.html"
+                            class="text-gray-200 font-medium hover:text-primary relative group transition-colors">Engagements<span
+                                class="absolute bottom-[-5px] left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+                    </li>
+                    <li><a href="why-us.html"
+                            class="text-gray-200 font-medium hover:text-primary relative group transition-colors">Why
+                            Us<span
+                                class="absolute bottom-[-5px] left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+                    </li>
+                    <li><a href="contact.html"
+                            class="text-gray-200 font-medium hover:text-primary relative group transition-colors">Contact<span
+                                class="absolute bottom-[-5px] left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+                    </li>
+                </ul>
+            </nav>
+            <a href="contact.html"
+                class="hidden md:inline-block bg-primary text-white px-5 py-2.5 rounded-lg font-medium hover:bg-primary-dark hover:-translate-y-0.5 transition-all shadow-lg hover:shadow-gleam">Free
+                Consultation</a>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden flex flex-col gap-1.5 p-1 border-none bg-transparent cursor-pointer"
+                id="mobileMenuBtn" aria-label="Toggle Menu">
+                <span class="w-6 h-0.5 bg-gray-200 rounded-sm transition-all duration-300 origin-center"></span>
+                <span class="w-6 h-0.5 bg-gray-200 rounded-sm transition-all duration-300 origin-center"></span>
+                <span class="w-6 h-0.5 bg-gray-200 rounded-sm transition-all duration-300 origin-center"></span>
+            </button>
+        </div>
+        <!-- Mobile Nav Menu -->
+        <nav class="md:hidden absolute top-full left-0 w-full bg-bg-main shadow-xl hidden flex-col border-t border-gray-800"
+            id="mobileNavList">
+            <ul class="flex flex-col p-5 gap-4">
+                <li><a href="about.html"
+                        class="block text-gray-200 hover:text-primary py-2 border-b border-gray-800">About</a></li>
+                <li><a href="practice-areas.html" class="block text-primary py-2 border-b border-gray-800">Practice
+                        Areas</a>
+                </li>
+                <li><a href="highlights.html"
+                        class="block text-gray-200 hover:text-primary py-2 border-b border-gray-800">Highlights</a></li>
+                <li><a href="news.html"
+                        class="block text-gray-200 hover:text-primary py-2 border-b border-gray-800">Engagements</a>
+                </li>
+                <li><a href="why-us.html"
+                        class="block text-gray-200 hover:text-primary py-2 border-b border-gray-800">Why Us</a></li>
+                <li><a href="contact.html" class="block text-gray-200 hover:text-primary py-2">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Expertise Section -->
+    <section class="py-24 bg-bg-section" id="expertise">
+        <div class="container mx-auto px-5">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal-up">
+                <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">Legal Expertise</p>
+                <h2 class="text-4xl font-serif font-bold text-white mb-4">Areas of Practice</h2>
+                <p class="text-text-gray">Specialized legal solutions for complex individual and corporate matters.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Expertise Cards -->
+                <div
+                    class="glass-card rounded-xl overflow-hidden border border-white/5 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 reveal-up group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="Corporate & Commercial Laws.jpg" alt="Corporate"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-serif font-bold text-white">Corporate & Commercial</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-4">
+                        <div class="flex items-center gap-3 mb-3">
+                            <img src="drug.jpg" alt="Icon" class="w-8 h-8 object-contain opacity-80">
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">Business Law</span>
+                        </div>
+                        <p class="text-text-gray text-sm">Expertise in banking laws, corporate disputes, and
+                            representing major entities like NBP, UBL, and PTCL.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="glass-card rounded-xl overflow-hidden border border-white/5 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 reveal-up group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="drug.jpg" alt="Drug Law"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-serif font-bold text-white">Drug & Pharmacy Law</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-4">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-prescription-bottle-alt text-primary text-lg"></i>
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">Regulatory</span>
+                        </div>
+                        <p class="text-text-gray text-sm">Specialized experience as Former Chairman of the Drug Court,
+                            handling complex pharmaceutical cases.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="glass-card rounded-xl overflow-hidden border border-white/5 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 reveal-up group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="Civl-Criminal-Law.jpg" alt="Civil Trials"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-serif font-bold text-white">Civil & Criminal Trials</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-4">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-gavel text-primary text-lg"></i>
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">Litigation</span>
+                        </div>
+                        <p class="text-text-gray text-sm">Vast experience in civil litigation, criminal trials, appeals,
+                            and eviction matters.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="glass-card rounded-xl overflow-hidden border border-white/5 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 reveal-up group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="hqdefault.jpg" alt="Constitutional Law"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-serif font-bold text-white">Constitutional & Writs</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-4">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-balance-scale text-primary text-lg"></i>
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">High Court</span>
+                        </div>
+                        <p class="text-text-gray text-sm">Handling Writ Petitions, Constitutional matters, and
+                            high-profile appeals in the Supreme Court.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="glass-card rounded-xl overflow-hidden border border-white/5 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 reveal-up group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="taxation.jpg" alt="Taxation"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-serif font-bold text-white">Taxation Law</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-4">
+                        <div class="flex items-center gap-3 mb-3">
+                            <img src="" alt="FBR" class="w-8 h-8 object-contain opacity-80">
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">Fiscal</span>
+                        </div>
+                        <p class="text-text-gray text-sm">Representing the Federal Board of Revenue (FBR) and private
+                            clients in complex tax litigation.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="glass-card rounded-xl overflow-hidden border border-white/5 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 reveal-up group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="family.jpg" alt="Family Law"
+                            class="w-full h-full object-contain p-8 bg-white/5 transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-xl font-serif font-bold text-white">Family & Custody</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-4">
+                        <div class="flex items-center gap-2 mb-3">
+                            <i class="fas fa-users text-primary text-lg"></i>
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">Personal Law</span>
+                        </div>
+                        <p class="text-text-gray text-sm">Compassionate and legally sound representation in family law
+                            disputes and child custody cases.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Clients & Legal Services Section -->
+        <section class="py-24 bg-bg-light" id="clients">
+            <div class="container mx-auto px-5">
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal-up">
+                    <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">Trusted By</p>
+                    <h2 class="text-3xl font-bold text-white mb-4">Clients & Legal Services</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    <!-- Client Items -->
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/cantonment_board.jpg" alt="Cantonment Board"
+                                class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">Cantonment Board</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/ministry_human_rights.jpg" alt="Ministry of Law"
+                                class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">Ministry of Law and Human Rights</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/ministry_safron.jpg" alt="Ministry of SAFRON"
+                                class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">Ministry of SAFRON</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/ministry_commerce_logo.jpg" alt="Ministry of Commerce"
+                                class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">Ministry of Commerce</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/fbr.png" alt="FBR" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">Federal Board of Revenue (FBR)</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/wapda_pesco.jpg" alt="WAPDA" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">WAPDA / PESCO</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/wapda_pesco.jpg" alt="NEPRA" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">NEPRA</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/sngpl_logo.jpg" alt="SNGPL" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">SNGPL</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/ptcl_logo.jpg" alt="PTCL" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">PTCL</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/multinational_logo.jpg" alt="National & Multinational Cos"
+                                class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">National & Multinational Cos</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/nbp_logo.jpg" alt="National Bank" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">National Bank of Pakistan</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/ubl_logo.jpg" alt="UBL" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">United Bank Limited (UBL)</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/caa_logo.jpg" alt="CAA" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">Civil Aviation Authority</span>
+                    </div>
+                    <div
+                        class="bg-bg-main p-6 rounded-xl border border-gray-800 hover:border-primary/50 transition-all duration-300 reveal-up flex flex-col items-center text-center gap-4 group">
+                        <div
+                            class="w-16 h-16 flex items-center justify-center p-2 bg-white/5 rounded-lg group-hover:bg-white/10 transition-colors">
+                            <img src="logos/pia_logo.jpg" alt="PIA" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-gray-200 font-medium text-sm">Pakistan International Airlines</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white pt-16 pb-8 border-t border-white/5">
+        <div class="container mx-auto px-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+                <div class="footer-brand">
+                    <a href="index.html" class="flex items-center gap-2.5 text-xl font-bold text-white mb-4">
+                        <i class="fas fa-scale-balanced text-primary"></i>
+                        <span>Qureshi Law Associates</span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed">Legal excellence with a legacy of 31+ years.
+                        Committed to justice and serving clients at the highest forums in Pakistan.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Quick Links</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="#about" class="text-gray-400 hover:text-primary text-sm transition-colors">About
+                                Profile</a></li>
+                        <li><a href="#expertise"
+                                class="text-gray-400 hover:text-primary text-sm transition-colors">Practice Areas</a>
+                        </li>
+                        <li><a href="#news" class="text-gray-400 hover:text-primary text-sm transition-colors">Global
+                                Engagements</a></li>
+                        <li><a href="#contact"
+                                class="text-gray-400 hover:text-primary text-sm transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Key Areas</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="#expertise"
+                                class="text-gray-400 hover:text-primary text-sm transition-colors">Corporate Law</a>
+                        </li>
+                        <li><a href="#expertise" class="text-gray-400 hover:text-primary text-sm transition-colors">Drug
+                                Court Cases</a></li>
+                        <li><a href="#expertise"
+                                class="text-gray-400 hover:text-primary text-sm transition-colors">Supreme Court
+                                Appeals</a></li>
+                        <li><a href="#expertise" class="text-gray-400 hover:text-primary text-sm transition-colors">Tax
+                                & Banking</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Contact Us</h4>
+                    <p class="text-gray-400 text-sm mb-2"><i class="fas fa-phone text-primary mr-2"></i> +92-300-5900934
+                    </p>
+                    <p class="text-gray-400 text-sm"><i class="fas fa-envelope text-primary mr-2"></i>
+                        habib.advocate76@yahoo.com</p>
+                    <div class="flex gap-3 mt-4">
+                        <a href="#"
+                            class="w-9 h-9 bg-white/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="#"
+                            class="w-9 h-9 bg-white/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="w-9 h-9 bg-white/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center md:flex md:justify-between md:items-center pt-8 text-gray-500 text-sm">
+                <p>&copy; 2024 Muhammad Habib Qureshi. All Rights Reserved.</p>
+                <div class="flex gap-6 justify-center mt-4 md:mt-0">
+                    <a href="#" class="hover:text-primary transition-colors">Terms & Conditions</a>
+                    <a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
